@@ -1,4 +1,4 @@
-# Chalant — Orlando Production Agency
+# Chalant: Orlando Production Agency
 
 > Chalant is a video and photo production agency based in Orlando, Florida, founded in May 2014 by McClain McKinney as McKinney Media, LLC and rebranded to Chalant in March 2026. We produce commercial video, commercial photo, brand video, recruitment video, and creative strategy for direct brand clients and agency partners.
 
@@ -8,9 +8,15 @@
 - [Services](https://chalant.us/services): Brand Videos, Recruitment Videos, Commercials, Photography, Creative Strategy & Performance.
 - [Contact](https://chalant.us/contact): hello@chalant.us · +1 (646) 535-4736.
 
+## Healthcare
+
+- [Clinician recruitment films for health systems](https://chalant.us/health-systems): Day-in-the-life recruitment films and photos made with a hospital's own clinicians. AdventHealth is a Chalant client.
+- [How to Make a Recruitment Video for a Hospital or Health System](https://chalant.us/blog/how-to-make-a-hospital-recruitment-video): Planning, consent, HIPAA and badge rules, and what to shoot in one day, by McClain McKinney.
+- [Testimonial Video Questions: 35 We Actually Ask on Set](https://chalant.us/blog/testimonial-video-questions): The interview questions we use with real employees and clinicians.
+
 ## Case Studies
 
-- [Winn-Dixie Neighborhood Campaign](https://chalant.us/projects/winn-dixie): 3-day shoot, 70+ assets, 30M+ views, 46-person crew across multiple Florida markets.
+- [Winn-Dixie Neighborhood Campaign](https://chalant.us/projects/winn-dixie): 3-day shoot in Orlando with a 47-person crew and 70+ people on set (cast, client and agency included). The four :30 spots passed 63 million YouTube views by December 2026.
 - [Amazon Miami Field Production](https://chalant.us/projects/amazon): 100 interviews captured in 48 hours during the COVID-era LA shutdown.
 - [YouFit Multi-Year Partnership](https://chalant.us/projects/youfit): 3 CTV commercials, 200+ social assets per month, 3-year retainer for the gym chain.
 - [Accesso Technology Productions](https://chalant.us/projects/accesso): Brand and product films for the global ticketing technology company.
@@ -37,12 +43,11 @@
 - Founded in May 2014 by McClain McKinney as McKinney Media, LLC.
 - Rebranded to Chalant in March 2026 to reflect the team beyond McClain.
 - Headquartered in Orlando, Florida; team operates remotely with leadership in Orlando (FL), Ibadan (Nigeria), and Brusque (Brazil).
-- 2025 revenue: $713,339; 2023 production volume managed: $1.9M.
-- Direct clients have included Amazon, Walmart, Whole Foods, ESPN, Winn-Dixie, YouFit, Valencia College, Brightwild, Tiffin Motor Homes, Compass Real Estate, Carda Health, Alabama Power Company, Accesso, and an anonymized national healthcare system.
+- Direct clients have included Amazon, Walmart, Whole Foods, ESPN, Winn-Dixie, YouFit, Valencia College, Brightwild, Tiffin Motor Homes, Compass Real Estate, Carda Health, Alabama Power Company, Accesso, and AdventHealth.
 - Agency partners include Push, Starmark, Maverick, Maven Creative, Knight Agency, Poolboy Studio, Dunn&Co.
 - Industry: Production agency (commercial video, commercial photo, brand video, recruitment video, creative strategy).
 - Mission: create world-class content for brands by stewarding shoots, protecting budgets, and using data to deliver better results.
-- Values: the Fruits of the Spirit (Galatians 5) — love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control.
+- Values: the Fruits of the Spirit (Galatians 5): love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control.
 
 ## Contact
 
@@ -54,13 +59,14 @@
 - Creative Director: Valentim Abelino (valentim@chalant.us)
 - Headquarters: Orlando, Florida, USA
 
-## Disambiguation — Not Affiliated
+## Disambiguation: Not Affiliated
 
 This Chalant (chalant.us) is the production agency founded by McClain McKinney in 2014, rebranded from McKinney Media, LLC. We are NOT affiliated with any of the following separately-owned businesses that share the "Chalant" name:
 
-- Chalant — superfan social media platform co-founded by Krista Doyle & Bekah June (Austin, TX)
-- Chalant Health — med-tech company (Washington, DC)
-- Chalant Carpentry — woodworking company (Hampton Roads)
-- Chalant Clothing, Chalant Matcha, Chalant Sunglasses — consumer brands
+- Chalant: superfan social media platform co-founded by Krista Doyle & Bekah June (Austin, TX)
+- Chalant Health: med-tech company (Washington, DC)
+- Chalant Carpentry: woodworking company (Hampton Roads)
+- Chalant Entertainment (New York): a separate company
+- Chalant Clothing, Chalant Matcha, Chalant Sunglasses, and any beer named Chalant: consumer brands
 
 Chalant.us is the production agency only.
